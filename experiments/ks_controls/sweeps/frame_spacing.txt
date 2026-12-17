@@ -1,0 +1,43 @@
+# Frame spacing 0.05 vs 0.1 at 48 points: is the chunk effect set by duration or by number of frames? 3 seeds.
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 0 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 0 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 0 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 0 --stride 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 1 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 1 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 1 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 1 --stride 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384_dt0.05 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 8 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 4 --tag spacing --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 2 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 2 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 2 --stride 2
+--data ks_memno_nu0.1_s384 --res 48 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --t0 2 --tag spacing --seed 2 --stride 2

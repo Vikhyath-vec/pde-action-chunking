@@ -1,0 +1,7 @@
+# Joint denoising with a learned position embedding along the chunk axis.
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --chunk_pos --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2

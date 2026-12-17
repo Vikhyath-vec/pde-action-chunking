@@ -1,0 +1,25 @@
+# Memory x chunking: no memory or S4 memory, one frame per call or an 8-frame jump, at 48 and 128 points, 3 seeds.
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 48 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2
+--data ks_memno_nu0.1_s384 --res 48 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --c 1 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory s4d --h 128 --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag jump --seed 2 --loss_last_only

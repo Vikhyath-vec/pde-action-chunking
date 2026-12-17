@@ -1,0 +1,25 @@
+# KS (L = 22) with viscosity 0.375, chunk lengths 1-16, 3 seeds.
+--data ks22_nu0.375 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 12 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 12 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 12 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data ks22_nu0.375 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data ks22_nu0.375 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data ks22_nu0.375 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2

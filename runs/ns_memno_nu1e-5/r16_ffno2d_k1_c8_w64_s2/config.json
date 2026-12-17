@@ -1,0 +1,53 @@
+{
+ "data": "ns_memno_nu1e-5",
+ "arch": "ffno",
+ "k": 1,
+ "c": 8,
+ "h": 64,
+ "modes": 0,
+ "res": 16,
+ "obs": "sub",
+ "traj_batch": 32,
+ "accum": 64,
+ "warmup": 0,
+ "halve_every": 2880,
+ "noise_std": 0.0,
+ "noise_band": [
+  0,
+  0
+ ],
+ "steps": 9600,
+ "bs": 32,
+ "lr": 0.001,
+ "wd": 0.0001,
+ "t0": 3,
+ "eval_every": 2400,
+ "ckpt_every": 2000,
+ "seed": 2,
+ "tag": "w64",
+ "device": "cuda",
+ "amp": false,
+ "data_meta": {
+  "pde": "ns2d",
+  "nu": 1e-05,
+  "dt": 0.1,
+  "n_frames": 33,
+  "S": 64,
+  "solver_n": 512,
+  "solver_dt": 0.0005,
+  "forcing": "0.1 (sin(2 pi (x + y)) + cos(2 pi (x + y)))",
+  "ic": "GRF tau=7 alpha=2.5, Li et al. normalization (amp sqrt 2)",
+  "resolution_check": {
+   "frame 8": 2.991439984612043e-08,
+   "frame 16": 3.247975777220802e-10,
+   "frame 32": 1.4370794831908285e-10
+  }
+ },
+ "scale": 0.31979623436927795,
+ "Ntr": 1024,
+ "F": 33,
+ "S": 16,
+ "dt": 0.1,
+ "out_dir": "runs/ns_memno_nu1e-5/r16_ffno2d_k1_c8_w64_s2",
+ "dim": 2
+}

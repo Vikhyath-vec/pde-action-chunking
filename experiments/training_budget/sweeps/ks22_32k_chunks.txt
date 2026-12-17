@@ -1,0 +1,10 @@
+# KS (L = 22) at 32k steps with chunk lengths 2, 4 and 16, 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 2

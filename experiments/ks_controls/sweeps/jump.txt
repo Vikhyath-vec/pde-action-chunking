@@ -1,0 +1,19 @@
+# Jump models: one call predicts c frames ahead and only that frame is supervised (--loss_last_only), 3 seeds.
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 0 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 1 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 2 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 4 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag jump --seed 2 --loss_last_only

@@ -1,0 +1,13 @@
+# Heat chunk length sweep, seeds 1-2.
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 2 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 4 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 8 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 32 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 2 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 4 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 8 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 32 --h 64 --steps 4000 --bs 128 --eval_every 4000 --seed 2

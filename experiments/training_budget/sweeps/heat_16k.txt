@@ -1,0 +1,16 @@
+# Heat at 16k steps, chunk lengths 1-32, 3 seeds.
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 0
+--data heat_nu0.02 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 0
+--data heat_nu0.02 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 0
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 0
+--data heat_nu0.02 --res 64 --k 1 --c 32 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 0
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 32 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 1
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 2
+--data heat_nu0.02 --res 64 --k 1 --c 32 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 2

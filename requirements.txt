@@ -1,0 +1,5 @@
+torch
+numpy
+scipy
+matplotlib
+modal  # optional, for cloud GPU runs

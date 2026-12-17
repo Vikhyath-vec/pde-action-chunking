@@ -1,0 +1,10 @@
+# Width 256 at 128 points, chunk lengths 1, 2 and 4, 3 seeds.
+--data ks_memno_nu0.1 --res 128 --k 1 --c 1 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 0
+--data ks_memno_nu0.1 --res 128 --k 1 --c 1 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 1
+--data ks_memno_nu0.1 --res 128 --k 1 --c 1 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 2
+--data ks_memno_nu0.1 --res 128 --k 1 --c 2 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 0
+--data ks_memno_nu0.1 --res 128 --k 1 --c 2 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 1
+--data ks_memno_nu0.1 --res 128 --k 1 --c 2 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 2
+--data ks_memno_nu0.1 --res 128 --k 1 --c 4 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 0
+--data ks_memno_nu0.1 --res 128 --k 1 --c 4 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 1
+--data ks_memno_nu0.1 --res 128 --k 1 --c 4 --h 256 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 26 --tag w256 --seed 2

@@ -1,0 +1,7 @@
+# KS (L = 22) at 256k steps x batch 128: one-step vs 8 frames, 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 256000 --eval_every 128000 --tag b256k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 256000 --eval_every 128000 --tag b256k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 256000 --eval_every 128000 --tag b256k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 256000 --eval_every 128000 --tag b256k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 256000 --eval_every 128000 --tag b256k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 256000 --eval_every 128000 --tag b256k --seed 2

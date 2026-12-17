@@ -1,0 +1,26 @@
+# KS (L = 22): input noise on 8-frame models, and solver-labelled noise on one-step models.
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 0
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 1
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 2
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 3
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 4
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 5
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 6
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 7
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 8
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 9
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 0
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 1
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 2
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 3
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 4
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 5
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 6
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 7
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 8
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 9
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 0
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 1
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 2
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 3
+--data ks22 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise_solver 0.01 --tag snoise01 --seed 4

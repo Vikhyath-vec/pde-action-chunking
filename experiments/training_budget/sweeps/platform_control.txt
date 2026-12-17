@@ -1,0 +1,13 @@
+# Repeat of the 64k heat and KdV-Burgers runs on Modal GPUs (seeds 7-9) to compare against local runs.
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 7
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 7
+--data kdvb_nu0.1 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 7
+--data kdvb_nu0.1 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 7
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 8
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 8
+--data kdvb_nu0.1 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 8
+--data kdvb_nu0.1 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 8
+--data heat_nu0.02 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 9
+--data heat_nu0.02 --res 64 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 9
+--data kdvb_nu0.1 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 9
+--data kdvb_nu0.1 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 9

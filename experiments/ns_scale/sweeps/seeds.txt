@@ -1,0 +1,11 @@
+# Seeds 1 and 2 for the width-grid models at viscosity 1e-5.
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 1
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 2
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 1
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 2
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 1
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 2
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 1
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 2
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 1
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 2

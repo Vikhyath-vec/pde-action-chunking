@@ -1,0 +1,25 @@
+# Extra seeds (to 7) for viscosity 0.375 and frame spacing 0.5.
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 3
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 3
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 3
+--data ks22 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 3
+--data ks22 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 3
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 4
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 4
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 4
+--data ks22 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 4
+--data ks22 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 4
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 5
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 5
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 5
+--data ks22 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 5
+--data ks22 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 5
+--data ks22 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 5
+--data ks22_nu0.375 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 6
+--data ks22_nu0.375 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 6
+--data ks22_nu0.375 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 6
+--data ks22 --res 64 --k 1 --c 3 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 6
+--data ks22 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 6
+--data ks22 --res 64 --k 1 --c 6 --h 64 --bs 128 --steps 4000 --eval_every 4000 --stride 2 --seed 6

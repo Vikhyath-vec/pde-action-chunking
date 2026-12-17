@@ -1,0 +1,31 @@
+# KS (L = 22) one-step stabilizers: residual form and input noise (0.01, 0.03), 10 seeds.
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 0
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 0
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 0
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 1
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 1
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 1
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 2
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 2
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 2
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 3
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 3
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 3
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 4
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 4
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 4
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 5
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 5
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 5
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 6
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 6
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 6
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 7
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 7
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 7
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 8
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 8
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 8
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --residual --tag res --seed 9
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.01 --tag noise01 --seed 9
+--data ks22 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --noise 0.03 --tag noise03 --seed 9

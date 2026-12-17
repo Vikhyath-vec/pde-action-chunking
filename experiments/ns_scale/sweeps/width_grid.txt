@@ -1,0 +1,25 @@
+# Navier-Stokes (viscosity 1e-3 and 1e-5): 2D FFNO widths 32 and 64, grids 32 and 64, chunk lengths 1, 2 and 8, seed 0.
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 2 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 2 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 64 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 2 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 2 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-3 --arch ffno --h 32 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 2 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 2 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 64 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w64 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 1 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 2 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 8 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 1 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 2 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0
+--data ns_memno_nu1e-5 --arch ffno --h 32 --k 1 --c 8 --res 32 --traj_batch 32 --accum 64 --warmup 0 --halve_every 2880 --steps 9600 --eval_every 2400 --tag w32 --seed 0

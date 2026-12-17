@@ -1,0 +1,7 @@
+# One-step 1D U-Net at 48 and 96 points (width matched to the FFNO parameter count), 3 seeds.
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 1 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 0
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 1 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 1
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 1 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 2
+--data ks_memno_nu0.1_s384 --arch unet --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 0
+--data ks_memno_nu0.1_s384 --arch unet --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 1
+--data ks_memno_nu0.1_s384 --arch unet --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 2

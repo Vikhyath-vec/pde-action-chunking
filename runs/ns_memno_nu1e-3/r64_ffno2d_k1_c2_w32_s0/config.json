@@ -1,0 +1,52 @@
+{
+ "data": "ns_memno_nu1e-3",
+ "arch": "ffno",
+ "k": 1,
+ "c": 2,
+ "h": 32,
+ "modes": 0,
+ "res": 0,
+ "traj_batch": 32,
+ "accum": 64,
+ "warmup": 0,
+ "halve_every": 2880,
+ "noise_std": 0.0,
+ "noise_band": [
+  0,
+  0
+ ],
+ "steps": 9600,
+ "bs": 32,
+ "lr": 0.001,
+ "wd": 0.0001,
+ "t0": 3,
+ "eval_every": 2400,
+ "ckpt_every": 2000,
+ "seed": 0,
+ "tag": "w32",
+ "device": "cuda",
+ "amp": false,
+ "data_meta": {
+  "pde": "ns2d",
+  "nu": 0.001,
+  "dt": 0.5,
+  "n_frames": 33,
+  "S": 64,
+  "solver_n": 256,
+  "solver_dt": 0.001,
+  "forcing": "0.1 (sin(2 pi (x + y)) + cos(2 pi (x + y)))",
+  "ic": "GRF tau=7 alpha=2.5, Li et al. normalization (amp sqrt 2)",
+  "resolution_check": {
+   "frame 8": 0.0,
+   "frame 16": 4.060367764669587e-13,
+   "frame 32": 0.0
+  }
+ },
+ "scale": 0.6157433390617371,
+ "Ntr": 1024,
+ "F": 33,
+ "S": 64,
+ "dt": 0.5,
+ "out_dir": "runs/ns_memno_nu1e-3/r64_ffno2d_k1_c2_w32_s0",
+ "dim": 2
+}

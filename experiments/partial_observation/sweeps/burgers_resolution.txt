@@ -1,0 +1,25 @@
+# Burgers at 16 and 128 points: history k in {1, 4} x chunk c in {1, 16}, 3 seeds.
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 16 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 128 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 128 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 128 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 128 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 0
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 16 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 128 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 128 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 128 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 128 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 1
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 16 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 128 --k 1 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 128 --k 1 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 128 --k 4 --c 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2
+--data burgers --res 128 --k 4 --c 16 --h 64 --bs 128 --steps 4000 --eval_every 4000 --seed 2

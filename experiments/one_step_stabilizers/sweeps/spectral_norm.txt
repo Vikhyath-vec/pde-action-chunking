@@ -1,0 +1,14 @@
+# KS (L = 22) with spectral norm on the pointwise layers: one-step x 10 seeds, 8 frames x 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 3
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 5
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 6
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 7
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 8
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --spectral_norm --tag sn --seed 9
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --spectral_norm --tag sn --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --spectral_norm --tag sn --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --spectral_norm --tag sn --seed 2

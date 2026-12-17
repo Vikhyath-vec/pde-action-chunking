@@ -1,0 +1,22 @@
+# Joint-denoising decoder: 1, 2 or 4 denoising steps, bidirectional or causal, at 128 points, width 64, 8 frames per call.
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 1 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --diffuse 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix attn --causal --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 4 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 2

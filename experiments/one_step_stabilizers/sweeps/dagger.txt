@@ -1,0 +1,31 @@
+# KS (L = 22): training on the model's own rollouts with DAgger and pushforward.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 3
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 3
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 5
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 5
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 6
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 6
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 7
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 7
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 8
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 8
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --dagger 3 --tag dagger --seed 9
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 1 --pushforward 0.5 --pf_calls 40 --pf_random --tag pfr --seed 9
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --dagger 3 --tag dagger --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --pushforward 0.5 --pf_calls 5 --pf_random --tag pfr --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --dagger 3 --tag dagger --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --pushforward 0.5 --pf_calls 5 --pf_random --tag pfr --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --dagger 3 --tag dagger --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --pushforward 0.5 --pf_calls 5 --pf_random --tag pfr --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --dagger 3 --tag dagger --seed 3
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --pushforward 0.5 --pf_calls 5 --pf_random --tag pfr --seed 3
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --dagger 3 --tag dagger --seed 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --c 8 --pushforward 0.5 --pf_calls 5 --pf_random --tag pfr --seed 4

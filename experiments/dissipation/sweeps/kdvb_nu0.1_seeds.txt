@@ -1,0 +1,15 @@
+# KdV-Burgers with viscosity 0.1: seeds 3-9 for one-step vs 8 frames.
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 3
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 3
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 4
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 4
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 5
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 5
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 6
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 6
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 7
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 7
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 8
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 8
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 1 --seed 9
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 8 --seed 9

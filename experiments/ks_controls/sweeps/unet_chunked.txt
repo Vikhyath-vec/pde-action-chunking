@@ -1,0 +1,10 @@
+# Chunked 1D U-Net at 48 points, 3 seeds.
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 2 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 0
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 2 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 1
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 2 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 2
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 4 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 0
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 4 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 1
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 4 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 2
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 8 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 0
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 8 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 1
+--data ks_memno_nu0.1_s384 --arch unet --h 96 --k 1 --c 8 --res 48 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag unet --seed 2

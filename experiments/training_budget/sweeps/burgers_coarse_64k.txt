@@ -1,0 +1,22 @@
+# Burgers on coarse grids at 64k steps, 3 seeds.
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 32 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 32 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 32 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 32 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 0
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 32 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 32 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 32 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 32 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 1
+--data burgers --res 16 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 16 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 16 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 32 --k 1 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 32 --k 1 --c 4 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 32 --k 1 --c 16 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2
+--data burgers --res 32 --k 4 --c 1 --h 64 --bs 128 --steps 64000 --eval_every 32000 --tag b64k --seed 2

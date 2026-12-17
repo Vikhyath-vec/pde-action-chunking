@@ -1,0 +1,17 @@
+# Five more seeds per arm for attention mixing and its control.
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 3
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 4
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 5
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 6
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix none --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 7
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 3
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 4
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 5
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 6
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 64 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w64 --seed 7
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 8 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --c 4 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --c 4 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --c 4 --memory none --h 128 --refine 2 --mix attn --traj_batch 32 --steps 12800 --wd 1e-4 --clip 1 --train_frames 0 --eval_every 3200 --tag w128 --seed 2

@@ -1,0 +1,27 @@
+# KS (L = 22): extra seeds, training-budget control, coarse time step and frame-rate study.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 32 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 32 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 16000 --eval_every 4000 --tag long
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 16000 --eval_every 4000 --tag long
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 16000 --eval_every 4000 --tag long
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --loss_last_only --tag last
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --loss_last_only --tag last
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 4000 --eval_every 4000 --stride 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 4000 --eval_every 4000 --stride 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --stride 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --stride 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --stride 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 4000 --eval_every 4000 --stride 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 2 --steps 4000 --eval_every 4000 --stride 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --stride 4
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --stride 4

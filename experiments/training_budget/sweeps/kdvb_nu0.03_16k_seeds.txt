@@ -1,0 +1,9 @@
+# KdV-Burgers (viscosity 0.03) at 16k steps: seeds 3 and 4.
+--data kdvb_nu0.03 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 3
+--data kdvb_nu0.03 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 3
+--data kdvb_nu0.03 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 3
+--data kdvb_nu0.03 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 3
+--data kdvb_nu0.03 --res 64 --k 1 --c 1 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 4
+--data kdvb_nu0.03 --res 64 --k 1 --c 2 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 4
+--data kdvb_nu0.03 --res 64 --k 1 --c 4 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 4
+--data kdvb_nu0.03 --res 64 --k 1 --c 8 --h 64 --bs 128 --steps 16000 --eval_every 8000 --tag long --seed 4

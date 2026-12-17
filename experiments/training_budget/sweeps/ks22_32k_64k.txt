@@ -1,0 +1,13 @@
+# KS (L = 22): one-step vs 8 frames at 32k and 64k steps, 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 64000 --eval_every 16000 --tag b64k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 64000 --eval_every 16000 --tag b64k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 64000 --eval_every 16000 --tag b64k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 64000 --eval_every 16000 --tag b64k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 64000 --eval_every 16000 --tag b64k --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 64000 --eval_every 16000 --tag b64k --seed 2

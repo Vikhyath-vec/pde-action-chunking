@@ -1,0 +1,25 @@
+# Memory protocol at width 128, 2048 trajectories, 10k steps: history k in {1, 4} x chunk c in {1, 4} at 32 and 64 points, 3 seeds.
+--data ks_nu0.1 --res 32 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 32 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 32 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 32 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 64 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 64 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 64 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 64 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 0
+--data ks_nu0.1 --res 32 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 32 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 32 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 32 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 64 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 64 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 64 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 64 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 1
+--data ks_nu0.1 --res 32 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 32 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 32 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 32 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 64 --k 1 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 64 --k 1 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 64 --k 4 --c 1 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2
+--data ks_nu0.1 --res 64 --k 4 --c 4 --h 128 --bs 128 --steps 10000 --eval_every 5000 --train_frames 26 --tag memnofull --seed 2

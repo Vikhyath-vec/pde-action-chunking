@@ -1,0 +1,68 @@
+# Periodic 1D U-Net (width 56, 1.25M parameters) on the small-PDE settings, same recipe as the FFNO runs.
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 0
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 1
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 2
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 3
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 3
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 2 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0.1 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 4000 --eval_every 4000 --seed 4
+--data kdvb_nu0 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 4000 --eval_every 4000 --seed 4
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 0
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 1
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 1 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 4 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 8 --steps 32000 --eval_every 16000 --tag b32k --seed 2
+--data ks22 --res 64 --k 1 --h 56 --arch unet --bs 128 --c 16 --steps 32000 --eval_every 16000 --tag b32k --seed 2

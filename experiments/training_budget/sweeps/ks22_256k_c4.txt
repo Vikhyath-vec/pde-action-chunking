@@ -1,0 +1,4 @@
+# KS (L = 22): 4 frames per call at 256k steps, 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 256000 --eval_every 128000 --tag b256k --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 256000 --eval_every 128000 --tag b256k --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 256000 --eval_every 128000 --tag b256k --seed 2

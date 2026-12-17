@@ -1,0 +1,163 @@
+# Extra seeds where the best chunk length was unresolved at 3 seeds (KdV-Burgers sweep and KS width/data variants).
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0.001 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0.003 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0.01 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0.03 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 3
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 4
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 5
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 6
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 7
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 8
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 2 --seed 9
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 3
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 4
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 5
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 6
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 7
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 8
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 4 --seed 9
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 3
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 4
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 5
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 6
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 7
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 8
+--data kdvb_nu0.1 --h 64 --bs 128 --steps 4000 --eval_every 4000 --res 64 --k 1 --c 16 --seed 9
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 4 --tag n128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 4 --tag n128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 4 --tag n128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 4 --tag n128 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 8 --tag n128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 8 --tag n128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 8 --tag n128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 8 --tag n128 --seed 6
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 16 --tag n128 --seed 3
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 16 --tag n128 --seed 4
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 16 --tag n128 --seed 5
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --n_train 128 --c 16 --tag n128 --seed 6

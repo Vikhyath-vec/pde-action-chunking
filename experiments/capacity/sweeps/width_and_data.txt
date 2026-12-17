@@ -1,0 +1,55 @@
+# KS (L = 22): widths 32 and 128 and 128 training trajectories, chunk lengths 1-32, 3 seeds.
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 1 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 1 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 1 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 2 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 2 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 2 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 4 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 8 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 16 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 32 --tag w32 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 32 --tag w128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 32 --n_train 128 --tag n128 --seed 0
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 1 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 1 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 1 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 2 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 2 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 2 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 4 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 8 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 16 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 32 --tag w32 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 32 --tag w128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 32 --n_train 128 --tag n128 --seed 1
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 1 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 1 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 1 --n_train 128 --tag n128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 2 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 2 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 2 --n_train 128 --tag n128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 4 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 4 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 4 --n_train 128 --tag n128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 8 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 8 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 8 --n_train 128 --tag n128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 16 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 16 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 16 --n_train 128 --tag n128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 32 --c 32 --tag w32 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 128 --c 32 --tag w128 --seed 2
+--data ks22 --res 64 --k 1 --bs 128 --steps 4000 --eval_every 4000 --h 64 --c 32 --n_train 128 --tag n128 --seed 2

@@ -1,0 +1,13 @@
+# Kolmogorov flow: 2D FFNO keeping 16 Fourier modes per axis, 32k steps.
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 1 --steps 32000 --eval_every 8000 --tag m16b32k --seed 0
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 2 --steps 32000 --eval_every 8000 --tag m16b32k --seed 0
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 4 --steps 32000 --eval_every 8000 --tag m16b32k --seed 0
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 8 --steps 32000 --eval_every 8000 --tag m16b32k --seed 0
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 1 --steps 32000 --eval_every 8000 --tag m16b32k --seed 1
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 2 --steps 32000 --eval_every 8000 --tag m16b32k --seed 1
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 4 --steps 32000 --eval_every 8000 --tag m16b32k --seed 1
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 8 --steps 32000 --eval_every 8000 --tag m16b32k --seed 1
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 1 --steps 32000 --eval_every 8000 --tag m16b32k --seed 2
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 2 --steps 32000 --eval_every 8000 --tag m16b32k --seed 2
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 4 --steps 32000 --eval_every 8000 --tag m16b32k --seed 2
+--data kf40 --arch ffno --h 64 --modes 16 --k 1 --c 8 --steps 32000 --eval_every 8000 --tag m16b32k --seed 2

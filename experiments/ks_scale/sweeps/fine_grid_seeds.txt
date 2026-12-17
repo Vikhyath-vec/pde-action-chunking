@@ -1,0 +1,13 @@
+# Three more seeds for the four noisiest 1D ladder models.
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 3
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 4
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 1 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 5
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 2 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 3
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 2 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 4
+--data ks_memno_nu0.1_s384 --arch ffno --h 128 --k 1 --c 2 --res 96 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 5
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 1 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 3
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 1 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 4
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 1 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 5
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 2 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 3
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 2 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 4
+--data ks_memno_nu0.1 --arch ffno --h 128 --k 1 --c 2 --res 128 --steps 12800 --bs 64 --lr 1e-3 --wd 1e-4 --traj_batch 32 --warmup 0 --train_frames 26 --t0 3 --eval_every 3200 --tag w128 --seed 5

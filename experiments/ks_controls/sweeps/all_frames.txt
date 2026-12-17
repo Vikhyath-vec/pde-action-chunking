@@ -1,0 +1,19 @@
+# Training on all 51 frames instead of the first 26, 1 / 8 / 16 frames per call at 32 and 128 points, 3 seeds.
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2
+--data ks_memno_nu0.1_s384 --res 32 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 0
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 1
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 1 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 8 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2
+--data ks_memno_nu0.1_s384 --res 128 --k 1 --c 16 --h 128 --traj_batch 32 --warmup 0 --steps 12800 --eval_every 3200 --train_frames 51 --tag allframes --seed 2

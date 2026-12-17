@@ -1,0 +1,22 @@
+# KS (L = 22): 16k vs 4k steps, and last-frame-only loss, 3 seeds.
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 16000 --eval_every 4000 --tag long --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 16000 --eval_every 4000 --tag long --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 16000 --eval_every 4000 --tag long --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 16000 --eval_every 4000 --tag long --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 16000 --eval_every 4000 --tag long --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 16000 --eval_every 4000 --tag long --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 16000 --eval_every 4000 --tag long --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 16000 --eval_every 4000 --tag long --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 1 --steps 16000 --eval_every 4000 --tag long --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 16000 --eval_every 4000 --tag long --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 16000 --eval_every 4000 --tag long --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 16000 --eval_every 4000 --tag long --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 0
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 1
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 4 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 8 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 2
+--data ks22 --res 64 --k 1 --h 64 --bs 128 --c 16 --steps 4000 --eval_every 4000 --loss_last_only --tag last --seed 2
